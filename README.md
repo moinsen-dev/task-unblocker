@@ -49,6 +49,18 @@ The therapy-near mode is limited to reflection, stabilization, and practical tas
 
 The Codex plugin manifest is at `.codex-plugin/plugin.json`, and the main skill is at `skills/task-unblocker/SKILL.md`.
 
+## Install In Codex
+
+This repository is also a Codex marketplace. Add the public GitHub repo as a marketplace:
+
+```toml
+[marketplaces.moinsen-task-unblocker]
+source_type = "git"
+source = "https://github.com/moinsen-dev/task-unblocker.git"
+```
+
+The marketplace manifest lives at `.agents/plugins/marketplace.json` and points Codex at this repository root, where `.codex-plugin/plugin.json` defines the plugin.
+
 Validate the plugin from this repo root:
 
 ```bash

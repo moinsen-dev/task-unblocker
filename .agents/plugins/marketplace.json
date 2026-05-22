@@ -1,0 +1,20 @@
+{
+  "name": "moinsen-task-unblocker",
+  "interface": {
+    "displayName": "Moinsen Task Unblocker"
+  },
+  "plugins": [
+    {
+      "name": "task-unblocker",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

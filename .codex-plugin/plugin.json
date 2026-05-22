@@ -1,0 +1,40 @@
+{
+  "name": "task-unblocker",
+  "version": "0.1.0",
+  "description": "Markdown-first Codex plugin for recursively analyzing task blockers, selecting a coaching or consulting mode, and generating a step-by-step action plan.",
+  "author": {
+    "name": "Moinsen Dev",
+    "url": "https://github.com/moinsen-dev"
+  },
+  "homepage": "https://github.com/moinsen-dev/task-unblocker",
+  "repository": "https://github.com/moinsen-dev/task-unblocker",
+  "license": "MIT",
+  "keywords": [
+    "task-coaching",
+    "blocker-graph",
+    "llm-wiki",
+    "markdown",
+    "consulting",
+    "planning"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Task Unblocker",
+    "shortDescription": "Analyze task blockers and produce a concrete German action plan.",
+    "longDescription": "Task Unblocker uses a local Markdown wiki pattern to capture a task or challenge, build a recursive Blocker-Graph, choose between business consulting, task coaching, and therapy-near reflection modes, and write a step-by-step final plan. It stores case artifacts under .task-unblocker/ in the target workspace.",
+    "developerName": "Moinsen Dev",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Hilf mir, eine blockierte Aufgabe zu lösen.",
+      "Analysiere dieses Problem als Blocker-Graph.",
+      "Erstelle aus dieser Herausforderung einen Aktionsplan."
+    ],
+    "websiteURL": "https://github.com/moinsen-dev/task-unblocker",
+    "brandColor": "#0F766E"
+  }
+}
